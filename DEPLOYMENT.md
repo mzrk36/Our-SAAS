@@ -55,7 +55,7 @@ Replace `YOUR_USERNAME` and `YOUR_REPO_NAME` with your actual GitHub username an
 1. **Framework Preset**: Vite
 2. **Root Directory**: . (keep as root)
 3. **Build Command**: `npm run build`
-4. **Output Directory**: `dist/client`
+4. **Output Directory**: `dist/public`
 5. **Install Command**: `npm install`
 
 ### 2.3 Add Environment Variables
